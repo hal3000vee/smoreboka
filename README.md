@@ -1,2 +1,2 @@
-# smorenoka
+# smoreboka
 Skismoring tips 
